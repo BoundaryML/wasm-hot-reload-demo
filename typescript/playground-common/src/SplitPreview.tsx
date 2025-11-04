@@ -71,7 +71,7 @@ export const SplitPreview: React.FC = () => {
         />
       </article>
       <article style={panelStyles}>
-        <header style={headerStyles}>Preview lorem ipsum</header>
+        <header style={headerStyles}>Preview ipsum</header>
         <pre style={previewStyles}>{code || '// Output preview will appear here'}</pre>
       </article>
     </section>

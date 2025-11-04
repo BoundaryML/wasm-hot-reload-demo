@@ -1,9 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { PlaygroundProvider, SplitPreview } from '@wasm-example/playground-common';
+import { SplitPreview } from '@wasm-example/playground-common';
 
-const PlaygroundView = () => (
+const Page = () => (
   <main>
     <header>
       <h1>Web Playground</h1>
@@ -14,12 +14,6 @@ const PlaygroundView = () => (
     </header>
     <SplitPreview />
   </main>
-);
-
-const Page = () => (
-  <PlaygroundProvider>
-    <PlaygroundView />
-  </PlaygroundProvider>
 );
 
 export default Page;
