@@ -7,6 +7,8 @@ node_modules/
 **/build/
 **/.next/
 **/out/
+.turbo/
+**/.turbo/
 
 # Vite
 **/vite.dist/

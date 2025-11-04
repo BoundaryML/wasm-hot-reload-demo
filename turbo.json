@@ -1,0 +1,31 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": [
+    "engine/baml-runtime-wasm/src/**/*.rs",
+    "engine/baml-runtime-wasm/Cargo.toml"
+  ],
+  "tasks": {
+    "build:wasm": {
+      "outputs": ["wasm/**"],
+      "cache": true
+    },
+    "dev:standalone": {
+      "dependsOn": ["build:wasm"],
+      "persistent": true,
+      "cache": false
+    },
+    "dev:webapp": {
+      "dependsOn": ["build:wasm"],
+      "persistent": true,
+      "cache": false
+    },
+    "build": {
+      "dependsOn": ["build:wasm", "^build"],
+      "outputs": [
+        "typescript/playground-common/wasm/**",
+        "typescript/standalone/dist/**",
+        "typescript/webapp/.next/**"
+      ]
+    }
+  }
+}

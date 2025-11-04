@@ -4,10 +4,16 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:standalone": "pnpm --filter @wasm-example/standalone dev",
+    "dev:webapp": "pnpm --filter @wasm-example/webapp dev",
+    "build:wasm": "wasm-pack build engine/baml-runtime-wasm --target web --out-dir ../../typescript/playground-common/wasm --release"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.20.0"
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "turbo": "^2.6.0"
+  }
 }
