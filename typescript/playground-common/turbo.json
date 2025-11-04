@@ -4,10 +4,10 @@
   "tasks": {
     "build:wasm": {
       "inputs": [
-        "../../engine/**/*.rs"
+        "../../engine/baml-runtime-wasm/src/lib.rs"
       ],
       "outputs": ["wasm/**"],
-      "cache": false 
+      "cache": false
     },
     "build": {
       "dependsOn": ["build:wasm"],
