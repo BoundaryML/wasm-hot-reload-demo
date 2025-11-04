@@ -57,7 +57,7 @@ impl CasingVariants {
 
     #[wasm_bindgen(getter)]
     pub fn snake(&self) -> String {
-        "hot reload".to_string()
+        "hot reload v1".to_string()
         //self.snake.clone()
     }
 
