@@ -1,0 +1,21 @@
+# Node / pnpm
+node_modules/
+.pnpm-store/
+
+# Build outputs
+**/dist/
+**/build/
+**/.next/
+**/out/
+
+# Vite
+**/vite.dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript
+**/*.tsbuildinfo
