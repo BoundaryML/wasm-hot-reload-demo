@@ -1,7 +1,17 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { SplitPreview } from '@wasm-example/playground-common';
+
+const DevTools = dynamic(async () => {
+  const mod = await import('jotai-devtools');
+  return mod.DevTools;
+}, { ssr: false });
+
+if (typeof window !== 'undefined' && process.env.NODE_ENV !== 'production') {
+  void import('jotai-devtools/styles.css');
+}
 
 const Page = () => (
   <main>
@@ -13,6 +23,7 @@ const Page = () => (
       </p>
     </header>
     <SplitPreview />
+    {process.env.NODE_ENV !== 'production' ? <DevTools /> : null}
   </main>
 );
 

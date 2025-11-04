@@ -1,4 +1,9 @@
 import { SplitPreview } from '@wasm-example/playground-common';
+import { DevTools } from 'jotai-devtools';
+
+if (import.meta.env.DEV) {
+  void import('jotai-devtools/styles.css');
+}
 
 const App: React.FC = () => (
   <main className="app">
@@ -7,6 +12,7 @@ const App: React.FC = () => (
       <p>Shared UI components and state management come from the common package.</p>
     </header>
     <SplitPreview />
+    {import.meta.env.DEV ? <DevTools /> : null}
   </main>
 );
 
